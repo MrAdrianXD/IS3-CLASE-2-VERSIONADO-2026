@@ -1,4 +1,3 @@
-ghhjgjyv
-
-
-dsadasgitgfgh
+def main():
+    print("Hola, KKDVAKA!")
+    sadsda
